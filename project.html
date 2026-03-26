@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria — Projects</title>
+  <link rel="icon" type="image/png" href="images/one.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="page-project">
+
+  <div class="chrome-wrap">
+    <div class="ch ch-1"><img src="images/5.png" alt=""></div>
+    <div class="ch ch-2"><img src="images/4.png" alt=""></div>
+  </div>
+
+  <input type="checkbox" class="burger-check" id="burgerToggle">
+  <div class="mob-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="project.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header class="hdr">
+    <a href="index.html" class="logo"><em>M</em>ARIA<span class="logo-dot"></span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="project.html" class="active">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <label class="burger-label" for="burgerToggle">
+      <span></span><span></span><span></span>
+    </label>
+  </header>
+
+  <!-- Tab radios -->
+  <input type="radio" class="tab-check" name="proj-tab" id="tab-mag" checked>
+  <input type="radio" class="tab-check" name="proj-tab" id="tab-poster">
+  <input type="radio" class="tab-check" name="proj-tab" id="tab-uiux">
+  <input type="radio" class="tab-check" name="proj-tab" id="tab-brand">
+
+  <!-- PAGE HEADER -->
+  <div class="proj-header anim-1">
+    <div class="proj-header-left">
+      <p class="eyebrow">Selected Works</p>
+      <h1 class="proj-title">MY <em>Projects.</em></h1>
+    </div>
+    <div class="proj-header-right">
+      <p class="proj-count">06<span>works shown</span></p>
+    </div>
+  </div>
+
+  <!-- DEMO REEL -->
+  <section class="reel-section anim-2">
+    <div class="reel-inner">
+
+      <div class="reel-info">
+        <div>
+          <p class="reel-tag"><i class="fa-solid fa-clapperboard"></i> Demo Reel 2025</p>
+          <h2 class="reel-title">WATCH<br>THE REEL.</h2>
+          <p class="reel-desc">
+            A curated showcase of graphic design work — editorial layouts, UI/UX concepts, poster art, and branding projects.
+          </p>
+        </div>
+        <div class="reel-btns">
+          <a href="#" class="reel-btn primary"><i class="fa-brands fa-youtube"></i> YouTube</a>
+          <a href="#" class="reel-btn ghost"><i class="fa-brands fa-vimeo-v"></i> Vimeo</a>
+        </div>
+      </div>
+
+      <div class="reel-video-col">
+        <div class="reel-placeholder">
+          <div class="reel-play-btn">
+            <i class="fa-solid fa-play"></i>
+          </div>
+          <p>Demo Reel — Coming Soon</p>
+        </div>
+        <iframe
+          class="reel-embed"
+          style="display:none"
+          src="https://www.youtube.com/embed/YOUR_VIDEO_ID_HERE"
+          title="Maria Design Demo Reel"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURED CAROUSEL -->
+  <section class="carousel-section anim-3">
+    <div class="carousel-head">
+      <p class="eyebrow" style="margin-bottom:0">Featured Gallery</p>
+      <h2>FEATURED PICKS.</h2>
+    </div>
+
+    <input type="radio" name="slides" id="r1" checked>
+    <input type="radio" name="slides" id="r2">
+    <input type="radio" name="slides" id="r3">
+
+    <div class="c-stage">
+      <label for="r1" class="c-card" id="cc1">
+        <img src="images/Beauty_Magazine_Cover.png" alt="Beauty Magazine Cover">
+        <div class="c-overlay">
+          <span class="c-oc">Magazine</span>
+          <span class="c-on">Beauty Magazine Cover</span>
+        </div>
+      </label>
+      <label for="r2" class="c-card" id="cc2">
+        <img src="images/Fashion__Magazine.jpg" alt="Fashion Blog Cover">
+        <div class="c-overlay">
+          <span class="c-oc">Magazine</span>
+          <span class="c-on">Fashion Blog Cover</span>
+        </div>
+      </label>
+      <label for="r3" class="c-card" id="cc3">
+        <img src="images/Fashion__Blog_Magazine.png" alt="Fashion Magazine">
+        <div class="c-overlay">
+          <span class="c-oc">Magazine</span>
+          <span class="c-on">Fashion Magazine</span>
+        </div>
+      </label>
+    </div>
+
+    <div class="c-dots">
+      <label for="r1" class="c-dot"></label>
+      <label for="r2" class="c-dot"></label>
+      <label for="r3" class="c-dot"></label>
+    </div>
+
+    <div class="c-texts">
+      <div class="ct ct1">
+        <h3><a href="images/Beauty_Magazine_Cover.png" target="_blank">Beauty Magazine Cover ↗</a></h3>
+        <p>Magazine · Editorial Design</p>
+      </div>
+      <div class="ct ct2">
+        <h3><a href="images/Fashion__Magazine.jpg" target="_blank">Fashion Blog Cover ↗</a></h3>
+        <p>Magazine · Editorial Design</p>
+      </div>
+      <div class="ct ct3">
+        <h3><a href="images/Fashion__Blog_Magazine.png" target="_blank">Fashion Magazine ↗</a></h3>
+        <p>Magazine · Editorial Design</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY TABS -->
+  <section class="proj-tabs-section anim-4">
+
+    <div class="tab-nav">
+      <label class="tab-btn" for="tab-mag"><i class="fa-regular fa-newspaper"></i> Magazine</label>
+      <label class="tab-btn" for="tab-poster"><i class="fa-solid fa-layer-group"></i> Poster</label>
+      <label class="tab-btn" for="tab-uiux"><i class="fa-solid fa-mobile-screen"></i> UI/UX</label>
+      <label class="tab-btn" for="tab-brand"><i class="fa-solid fa-wand-magic-sparkles"></i> Branding</label>
+    </div>
+
+    <!-- MAGAZINE -->
+    <div class="tab-panel" id="panel-mag">
+      <div class="mag-gallery">
+        <a href="images/Beauty_Magazine_Cover.png" target="_blank" class="mag-card">
+          <div class="mag-card-img">
+            <img src="images/Beauty_Magazine_Cover.png" alt="Beauty Magazine Cover">
+            <div class="mag-card-hover"><span class="mag-view-btn">View Full ↗</span></div>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Magazine · Editorial</span>
+            <p class="mag-title">Beauty Magazine Cover</p>
+            <p class="mag-desc">Editorial cover with torn-paper collage technique and feminine beauty aesthetics.</p>
+          </div>
+        </a>
+        <a href="images/Fashion__Magazine.jpg" target="_blank" class="mag-card">
+          <div class="mag-card-img">
+            <img src="images/Fashion__Magazine.jpg" alt="Fashion Blog Cover">
+            <div class="mag-card-hover"><span class="mag-view-btn">View Full ↗</span></div>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Magazine · Editorial</span>
+            <p class="mag-title">Fashion Blog Cover</p>
+            <p class="mag-desc">Bold typographic layout for a modern fashion publication with grid-overlay composition.</p>
+          </div>
+        </a>
+        <a href="images/Fashion__Blog_Magazine.png" target="_blank" class="mag-card">
+          <div class="mag-card-img">
+            <img src="images/Fashion__Blog_Magazine.png" alt="Fashion Magazine">
+            <div class="mag-card-hover"><span class="mag-view-btn">View Full ↗</span></div>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Magazine · Editorial</span>
+            <p class="mag-title">Fashion Magazine</p>
+            <p class="mag-desc">Contemporary editorial spread with oversized headline typography and dynamic photography.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- POSTER -->
+    <div class="tab-panel" id="panel-poster">
+      <div class="ph-grid">
+        <div class="ph-card">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Poster Design</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Poster</span>
+            <p class="mag-title">Event Poster</p>
+            <p class="mag-desc">High-impact typographic poster design for live events.</p>
+          </div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Poster Design</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Poster</span>
+            <p class="mag-title">Movie Poster</p>
+            <p class="mag-desc">Cinematic composition with bold visual hierarchy and atmosphere.</p>
+          </div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Poster Design</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Poster</span>
+            <p class="mag-title">Campaign Poster</p>
+            <p class="mag-desc">Minimal editorial poster with strong message and clean layout.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- UI/UX -->
+    <div class="tab-panel" id="panel-uiux">
+      <div class="mag-gallery">
+        <a href="images/UI.png" target="_blank" class="mag-card">
+          <div class="mag-card-img">
+            <img src="images/UI.png" alt="Mobile App Design">
+            <div class="mag-card-hover"><span class="mag-view-btn">View Full ↗</span></div>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">UI/UX</span>
+            <p class="mag-title">Mobile App Design</p>
+            <p class="mag-desc">User-centered interface for a lifestyle app with clean navigation.</p>
+          </div>
+        </a>
+        <div class="ph-card" style="border-radius:0">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <span>UI/UX Design</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">UI/UX</span>
+            <p class="mag-title">Web Dashboard</p>
+            <p class="mag-desc">Data-rich dashboard with accessible color system and responsive layout.</p>
+          </div>
+        </div>
+        <div class="ph-card" style="border-radius:0">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-desktop"></i>
+            <span>UI/UX Design</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">UI/UX</span>
+            <p class="mag-title">E-commerce UI</p>
+            <p class="mag-desc">Minimal product page redesign focused on conversion and visual hierarchy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BRANDING -->
+    <div class="tab-panel" id="panel-brand">
+      <div class="ph-grid">
+        <div class="ph-card">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Branding</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Branding</span>
+            <p class="mag-title">Brand Identity</p>
+            <p class="mag-desc">Logo, color palette, and full brand system for a startup.</p>
+          </div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-pen-nib"></i>
+            <span>Branding</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Branding</span>
+            <p class="mag-title">Logo Design</p>
+            <p class="mag-desc">Minimal mark and wordmark combination with type study.</p>
+          </div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-card-img">
+            <i class="fa-solid fa-swatchbook"></i>
+            <span>Branding</span>
+            <small>Coming Soon</small>
+          </div>
+          <div class="mag-card-info">
+            <span class="mag-cat-tag">Branding</span>
+            <p class="mag-title">Brand Guidelines</p>
+            <p class="mag-desc">Comprehensive style guide covering typography, color, and usage rules.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <div class="proj-cta">
+    <div class="cta-txt">
+      <p class="eyebrow">Let's Work Together</p>
+      <h2>HAVE A PROJECT <em>in mind?</em></h2>
+      <a href="contact.html" class="btn-solid">Get In Touch</a>
+    </div>
+    <div class="cta-ch"><img src="images/2.png" alt=""></div>
+  </div>
+
+</body>
+</html>

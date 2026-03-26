@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria — Portfolio</title>
+  <link rel="icon" type="image/png" href="images/one.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="page-home">
+
+  <!-- Decorative chrome shapes -->
+  <div class="chrome-wrap">
+    <div class="ch ch-1"><img src="images/6.png" alt=""></div>
+    <div class="ch ch-2"><img src="images/8.png" alt=""></div>
+    <div class="ch ch-3"><img src="images/7.png" alt=""></div>
+  </div>
+
+  <!-- Mobile nav toggle -->
+  <input type="checkbox" class="burger-check" id="burgerToggle">
+  <div class="mob-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="project.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- Header -->
+  <header class="hdr">
+    <a href="index.html" class="logo"><em>M</em>ARIA<span class="logo-dot"></span></a>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="project.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <label class="burger-label" for="burgerToggle">
+      <span></span><span></span><span></span>
+    </label>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+
+    <!-- LEFT: Text column -->
+    <div class="hero-text anim-1">
+      <div class="hero-text-inner">
+        <div class="hero-bg-num" aria-hidden="true">01</div>
+        <p class="eyebrow">BSIT Student · Graphic Designer</p>
+        <h1 class="hero-name">
+          HELLO,
+          <em>I'm Maria.</em>
+          <span class="sub">Designing the future,<br>one project at a time.</span>
+        </h1>
+      </div>
+      <p class="hero-desc">
+        I am a BSIT student specialising in digital design — using creative thinking to build clean, functional, and visually memorable digital experiences.
+      </p>
+      <div class="hero-cta-row">
+        <a href="project.html" class="btn-solid">View Projects</a>
+        <a href="about.html" class="btn-outline">About Me</a>
+      </div>
+      <div style="margin-top: 52px;">
+        <span class="hero-scroll-hint">Scroll to explore</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: Photo column — full bleed dark -->
+    <div class="hero-photo-col anim-2">
+      <div class="photo-ch top-right"><img src="images/1.png" alt=""></div>
+      <div class="photo-frame">
+        <img src="images/23.png" alt="Maria">
+      </div>
+      <div class="photo-tag">
+        <p>Based in</p>
+        <strong>Valenzuela, PH</strong>
+      </div>
+      <div class="photo-ch bot-left"><img src="images/4.png" alt=""></div>
+    </div>
+
+  </section>
+
+  <!-- Stat bar -->
+  <div class="stat-bar anim-3">
+    <div class="stat-item">
+      <span class="stat-num">03+</span>
+      <span class="stat-lbl">Years Designing</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">20+</span>
+      <span class="stat-lbl">Projects Completed</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">06</span>
+      <span class="stat-lbl">Tools Mastered</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">∞</span>
+      <span class="stat-lbl">Ideas in Progress</span>
+    </div>
+  </div>
+
+  <!-- Marquee strip -->
+  <div class="marquee-strip">
+    <div class="marquee-inner" aria-hidden="true">
+      <span class="marquee-item"><span>UI/UX</span> DESIGN</span>
+      <span class="marquee-item"><span>EDITORIAL</span> LAYOUT</span>
+      <span class="marquee-item"><span>BRAND</span> IDENTITY</span>
+      <span class="marquee-item"><span>POSTER</span> ART</span>
+      <span class="marquee-item"><span>MAGAZINE</span> COVERS</span>
+      <span class="marquee-item"><span>VISUAL</span> STORYTELLING</span>
+      <!-- duplicate for infinite scroll -->
+      <span class="marquee-item"><span>UI/UX</span> DESIGN</span>
+      <span class="marquee-item"><span>EDITORIAL</span> LAYOUT</span>
+      <span class="marquee-item"><span>BRAND</span> IDENTITY</span>
+      <span class="marquee-item"><span>POSTER</span> ART</span>
+      <span class="marquee-item"><span>MAGAZINE</span> COVERS</span>
+      <span class="marquee-item"><span>VISUAL</span> STORYTELLING</span>
+    </div>
+  </div>
+
+  <!-- Bottom ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span class="ticker-item">MARIA CANARIA<strong>✦</strong></span>
+      <span class="ticker-item">GRAPHIC DESIGNER<strong>✦</strong></span>
+      <span class="ticker-item">BSIT STUDENT<strong>✦</strong></span>
+      <span class="ticker-item">VALENZUELA PH<strong>✦</strong></span>
+      <span class="ticker-item">AVAILABLE FOR PROJECTS<strong>✦</strong></span>
+      <span class="ticker-item">MARIA CANARIA<strong>✦</strong></span>
+      <span class="ticker-item">GRAPHIC DESIGNER<strong>✦</strong></span>
+      <span class="ticker-item">BSIT STUDENT<strong>✦</strong></span>
+      <span class="ticker-item">VALENZUELA PH<strong>✦</strong></span>
+      <span class="ticker-item">AVAILABLE FOR PROJECTS<strong>✦</strong></span>
+    </div>
+  </div>
+
+</body>
+</html>

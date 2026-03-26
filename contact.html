@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria — Contact</title>
+  <link rel="icon" type="image/png" href="images/one.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="page-contact">
+
+  <div class="chrome-wrap">
+    <div class="ch ch-1"><img src="images/7.png" alt=""></div>
+    <div class="ch ch-2"><img src="images/1.png" alt=""></div>
+  </div>
+
+  <input type="checkbox" class="burger-check" id="burgerToggle">
+  <div class="mob-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="project.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header class="hdr">
+    <a href="index.html" class="logo"><em>M</em>ARIA<span class="logo-dot"></span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="project.html">Projects</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <label class="burger-label" for="burgerToggle">
+      <span></span><span></span><span></span>
+    </label>
+  </header>
+
+  <div class="contact-wrap">
+
+    <!-- LEFT -->
+    <div class="contact-left anim-1">
+      <p class="eyebrow">Get In Touch</p>
+      <h1 class="contact-h">
+        LET'S<br>CREATE<br><em>something.</em>
+      </h1>
+      <p class="contact-sub">
+        Whether you have a project idea, a collaboration, or just want to say hi — I'm always open.
+      </p>
+      <div class="c-links">
+        <a href="mailto:maria@email.com" class="c-lrow">
+          <div class="c-lic"><i class="fa-solid fa-envelope"></i></div>
+          <div><span class="c-ll">Email</span><span class="c-lv">maria@email.com</span></div>
+          <i class="fa-solid fa-arrow-right c-arr"></i>
+        </a>
+        <a href="#" class="c-lrow">
+          <div class="c-lic"><i class="fa-brands fa-behance"></i></div>
+          <div><span class="c-ll">Behance</span><span class="c-lv">behance.net/maria</span></div>
+          <i class="fa-solid fa-arrow-right c-arr"></i>
+        </a>
+        <a href="#" class="c-lrow">
+          <div class="c-lic"><i class="fa-brands fa-instagram"></i></div>
+          <div><span class="c-ll">Instagram</span><span class="c-lv">@maria.designs</span></div>
+          <i class="fa-solid fa-arrow-right c-arr"></i>
+        </a>
+        <a href="#" class="c-lrow">
+          <div class="c-lic"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div><span class="c-ll">LinkedIn</span><span class="c-lv">linkedin.com/in/maria</span></div>
+          <i class="fa-solid fa-arrow-right c-arr"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="contact-right anim-2">
+      <p class="eyebrow">Send a Message</p>
+      <form class="c-form" action="#" method="post">
+        <div class="f-row">
+          <div class="fg">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" name="name" placeholder="Your name" required>
+          </div>
+          <div class="fg">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" placeholder="you@email.com" required>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="fsubject">Subject</label>
+          <input type="text" id="fsubject" name="subject" placeholder="What's this about?">
+        </div>
+        <div class="fg">
+          <label for="fmsg">Message</label>
+          <textarea id="fmsg" name="message" rows="6" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button type="submit" class="btn-solid" style="align-self: flex-start; border: 1.5px solid var(--ink);">
+          Send Message →
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 Maria Canaria · Valenzuela, PH</p>
+    <div class="foot-soc">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-behance"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </footer>
+
+</body>
+</html>
